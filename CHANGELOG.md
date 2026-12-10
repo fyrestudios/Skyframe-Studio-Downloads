@@ -1,0 +1,140 @@
+# Changelog
+
+Get the current Windows installer from [GitHub Releases](https://github.com/fyrestudios/Skyframe-Studio-Downloads/releases). For the full historical release descriptions, see [archived release notes](RELEASE_HISTORY.md).
+
+## 2.17.0
+
+- Skyframe samples reference candidates across the session, and can refine small alignment errors when separate stars, including stars near the edges, independently support the correction.
+- **Review frames** shows which exposures were stacked or skipped and previews the originals. You can ask Skyframe to retry a frame skipped for quality on the next fresh stack; other safety checks still apply.
+- A C++ routine evaluates alignment measurements, with a portable fallback. The one-click workflow still stacks the selected exposures afresh.
+- Added the Skyframe Studio Personal Use License; bundled third-party components retain their own terms.
+
+## 2.16.0
+
+- Auto Finish can test several noise-reduction strengths and selects a cleaner result only when the existing checks for faint detail, stars and sky are satisfied. It keeps the earlier setting when the tests do not support a change.
+- A brief **Your result** explanation appears after Auto Finish. It summarizes available frame counts and checks, and says when a faint-detail comparison was unavailable.
+- Stack and Finish still builds a fresh stack from the selected exposures; the new finish checks do not add a saved-stack cache.
+
+## 2.15.0
+
+- Auto Finish measures recognized galaxy cores and applies additional, smoothly blended highlight protection when the core is especially bright.
+- When faint-detail checks soften a sky finish, Skyframe can still evaluate a cleaner result against its detail, color and star safeguards.
+- Explicit color gains take precedence over automatic catalog color.
+
+## 2.14.0
+
+- A built-in C++ processing routine accelerates the local detail restoration pass while retaining the same measured signal safeguards.
+- The portable numerical fallback remains available when the native routine is unavailable.
+
+## 2.13.0
+
+- Auto Finish uses measurements from different areas of the frame to restore supported nebula and galaxy detail.
+- Improved star separation uses locally fitted profiles, including overlapping stars.
+- Dark sky finishing checks uneven residual gradients and uses separate estimates of fine grain and coarser noise.
+- **View checks** shows matched previews for supported detail restoration and the measured star separation.
+
+## 2.12.0
+
+- **View checks** makes measured previews from the current run available during and after processing. Integration keeps its brightness scale as exposure accumulates.
+- Multi-night sky matching tests smooth background differences on independent exposures and held-out regions before applying a correction.
+- Supported calibration, filter combination, mosaic assembly, video processing and automatic finishing expose additional measurements.
+
+## 2.11.0
+
+- **Stack and Finish** can stack compatible Seestar broadband and dual-band exposures separately, then combine them when shared stars and repeatable emission agree. Broadband supplies the star colors. Skyframe uses one filter when the comparison falls short.
+- Skyframe uses compatible dark, flat and bias exposures recognized from FITS metadata. **Frame report** shows what calibration was applied.
+- Auto Finish can correct mild star blur near the edges when independent star measurements agree. Eligible raw mosaics retain independent exposure groups for **Signal Check**.
+- The Windows downloads include Gaia DR3 star positions for offline sky-coordinate checks when the FITS header or a recognized target supplies an approximate pointing. Gaia catalog color can still use online photometry.
+- Lunar and planetary videos can align multiple surface regions and show **Alignment points** as they stack. Finish adjustments keep the previous sharp preview visible until the new image is ready, and long registrations refresh the provisional stack as more exposures align.
+
+## 2.10.0
+
+- Make a mosaic from one folder of raw FITS exposures with **Stack and Finish**. Skyframe detects overlapping pointings, stacks each field, and uses shared stars to align them. It then matches brightness and sky levels across the overlaps before Auto Finish.
+- Supported Seestar captures can be grouped by the stars even when each FITS header repeats the same target coordinates. The live preview shows each panel joining the mosaic, and **Frame report** lists any panels it could not join.
+- Raw mosaics use native sampling. A linear FITS built from relative alignment alone has no absolute celestial coordinates. Single-field folders use regular stacking.
+
+## 2.9.0
+
+- Auto Finish uses separate exposure groups to protect repeating faint detail and stars while smoothing uneven glow. This also works on saved linear FITS files that retain those groups.
+- Recognized galaxies get stronger protection in bright cores and improved local contrast where the exposures support it. Auto can prefer compatible broadband Seestar exposures for galaxy color. Matching short exposures can recover highlights clipped in longer exposures.
+- Open lunar or planetary AVI and MP4 files for automatic frame ranking, alignment and stacking. Recognized comet captures can use measured motion. Multiple overlapping, plate-solved FITS stacks can be joined as a mosaic.
+
+## 2.8.0
+
+- Automatically give locally dimmed areas less weight when matched stars provide enough evidence. Clear areas keep their usual contribution. This works with standard stacking and 2× Bayer drizzle.
+- See the affected exposure and its **Cloud weighting** map during stacking. **Frame report** counts the exposures adjusted.
+- Find manual adjustments under **Light and sky**, **Color**, and **Detail**. Drag a slider for a live preview or type an exact value. Double-click a tone control's label to restore its starting value.
+
+## 2.7.0
+
+- Automatically detect and mask long aircraft and satellite streaks in native and 2× Bayer stacking. Usable pixels from affected exposures still contribute.
+- Check candidate streaks for features that repeat in the same sky location. View the mask during stacking and find the exposure count in Frame report.
+- Simplified the app header to show the Skyframe Studio name by itself.
+
+## 2.6.0
+
+- An early preview from the first aligned exposures appears while registration continues. Switch to Star matches for the alignment diagnostic.
+- Faster fresh stacks through more efficient per-frame processing and overlapping preparation with integration when memory permits.
+- Auto Finish checks faint structure against both exposure groups. It can soften the sky grade or adjust denoising when the measurements support the change.
+
+## 2.5.0
+
+- **Stack and Finish** and **Stack frames** process the selected exposures every time. Export a linear FITS when you want to keep a stack for later editing.
+- A stage strip follows the work as it happens. The live views label measured star matches, the running integration, rejected samples, and all-channel coverage during 2× Bayer drizzle.
+- Stacking can correct smooth camera-fixed glow when separate exposure groups confirm the pattern. Frame report shows when the correction applied.
+
+## 2.4.9
+
+- Added a per-user Windows Setup executable with desktop and Start menu shortcuts. Setup includes the Python runtime.
+- Auto Finish adapts brightness and color noise reduction to the fine grain measured in faint diffuse emission.
+- Local contrast follows detail recorded in both exposure groups. Auto Finish gives recognized galaxy cores stronger highlight protection.
+- The final image fits the full frame even if the basic preview was zoomed in. Suggested framing can be applied and reversed from the preview.
+- Color and levels respond while you drag, then the preview refines after you stop adjusting.
+
+## 2.4.8
+
+- Improved contrast in diffuse detail that repeats across separate exposure groups, with protection for stars and bright areas.
+- Added live stacking views for star alignment, the running integration, and rejected samples.
+- Switched the interface to a black-and-white theme while displaying photos in color.
+
+## 2.4.7
+
+- Reduced uneven raised brightness patches in the dim sky near emission, with added protection for repeating detail and stars.
+
+## 2.4.6
+
+- Reduced colored mottling at two scales while preserving the dark sky and using the split stacks to protect faint structure.
+
+## 2.4.5
+
+- Improved detection of small dark pits in the outer wings of bright stars and corrected clustered dips while preserving the star cores.
+
+## 2.4.4
+
+- Reduced color grain and blotches after stretching. Added a restrained first pass for small dark dips near bright stars.
+
+## 2.4.3
+
+- Feathered the transition between protected diffuse emission and the darkened background.
+
+## 2.4.2
+
+- Reduced memory pressure during 2× Bayer drizzle by using temporary disk storage for integration weights.
+- Further reduced weak diffuse glow near emission while protecting repeatable detail.
+
+## 2.4.1
+
+- Deepened weak background glow and used separate exposure groups to protect real, faint outer detail.
+
+## 2.4.0
+
+- Added automatic catalog-guided color and supported 2× Bayer drizzle using the original detector samples.
+- Used the native stack as a color reference for drizzle to protect stellar colors.
+
+## Earlier milestones
+
+- **2.3.0** introduced optional automatic framing and reuse of the most recent matching stack.
+- **2.2.2** introduced inspection and crop export at native pixel scale.
+- **2.2.1** improved automatic galaxy-core protection and used the split exposures to guide fine-grain reduction.
+- **2.2.0** added automated transparency normalization and supported sky-background matching across exposures.
+
