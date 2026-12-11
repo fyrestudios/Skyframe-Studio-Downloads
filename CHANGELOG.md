@@ -2,6 +2,17 @@
 
 Get the current Windows installer from [GitHub Releases](https://github.com/fyrestudios/Skyframe-Studio-Downloads/releases). For the full historical release descriptions, see [archived release notes](RELEASE_HISTORY.md).
 
+## 2.18.0
+
+- Recovering clipped highlights from short exposures can now work alongside 2× Bayer drizzle. The recovered cores retain the native measurements while the rest of the field gets finer sampling where coverage supports it.
+- **Stack and Finish** keeps the one-click workflow. Skyframe checks for identical pixels in each field so a renamed copy of the same exposure cannot inflate the stack or the faint-detail check.
+- **Star quality** compares the same stars across two groups of exposures. Where several nearby stars are consistently wider in one frame, that area can contribute less while sharper areas still count. A C++ routine measures elongation at any angle. Files are prepared in small batches on systems with enough memory.
+- **Auto Finish** uses differences between independent groups of exposures to estimate fine grain and broader noise before the image is stretched. The Dark sky finish uses those measurements when supported. See **Noise by scale** under **View checks**.
+- The redesigned workspace separates **Stack** and **Adjust**. Drag the **Split view** divider to compare the basic stretch and current edit at the same zoom. Preview levels show how many displayed pixels reach black or peak brightness.
+- **Review frames** adds clickable star width, roundness and weight plots, filtering, search and a CSV report.
+- **Edits** adds slider undo and redo, plus reusable tone presets. **Advanced finish → Curves** adds a brightness curve and controls for red and cyan saturation.
+- Open single-page, unprofiled linear 16-bit unsigned or 32-bit float TIFF stacks. Export 32-bit linear TIFF for other photo tools. Linear FITS remains the format for keeping split checks, coverage and sky coordinates when available.
+
 ## 2.17.0
 
 - Skyframe samples reference candidates across the session, and can refine small alignment errors when separate stars, including stars near the edges, independently support the correction.
