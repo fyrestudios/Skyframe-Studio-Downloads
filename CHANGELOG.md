@@ -2,6 +2,18 @@
 
 Get the current Windows installer from [GitHub Releases](https://github.com/fyrestudios/Skyframe-Studio-Downloads/releases). For the full historical release descriptions, see [archived release notes](RELEASE_HISTORY.md).
 
+## 3.0.0
+
+- **Stack and Finish** still starts fresh. For supported Dark sky stacks, Auto Finish compares up to five edits on selected full-resolution areas. It checks fine variation, star contrast, faint detail and clipping. It keeps the original finish when the measurements are inconclusive.
+- **Star and sky detail** gets local color-fringe control and more selective smoothing. Faint fields, galaxies and star fields get different trials. The standard preview stays lightweight. Use **100%** to inspect the full render.
+- **Multiple nights** can contribute different weights. Skyframe checks for inconsistent detail across separate nights and shifted sensor positions when possible. It limits extra enhancement where the groups disagree. It never deletes source frames.
+- **Alignment** can correct position-dependent errors when separate stars confirm the improvement. Fields that need this correction use native resolution. Other eligible Bayer fields can still use 2× drizzle. Compatible, explicitly identified raw master calibration files are now accepted under strict matching rules.
+- **Moon and planets** support standard 8-bit and 16-bit SER in addition to AVI and MP4. Skyframe chooses how many frames to keep from measured sharpness and adjusts the finish at three scales.
+- **Capture notes** explains decisions and suggests improvements. A rough remaining time appears after enough progress. If finishing fails after integration, the completed stack stays available in memory for export or another Auto Finish attempt.
+- **Save project** in Edits makes an optional local .skyframe file containing the image and editing settings. Open it to resume work. Fresh stacking never loads a previous project automatically.
+- **Sky labels** places selected catalog objects on images with suitable celestial coordinates. Export a separate 8-bit labeled PNG or choose **Safe to share** for linear FITS to strip the original metadata, including the sky solution.
+- A new C++ OpenCL path tests selected blur operations on compatible GPUs. Skyframe checks speed and numerical agreement and keeps CPU processing when needed. No GPU setup is required.
+
 ## 2.18.0
 
 - Recovering clipped highlights from short exposures can now work alongside 2× Bayer drizzle. The recovered cores retain the native measurements while the rest of the field gets finer sampling where coverage supports it.

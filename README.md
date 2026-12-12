@@ -11,9 +11,11 @@ On the release page, choose **Windows-x64-Setup.exe** under Assets. Run Setup to
 ## What it does
 
 - Watch stars align, exposures combine and transient pixels get rejected. **Review frames** lets you inspect a frame by clicking its point on a quality graph.
-- **Auto Finish** can compare two independent groups of exposures to tell fine grain from repeatable faint detail.
-- Use **Split view** to compare your edit to a basic stretch at the same zoom. Fine-tune curves and color, undo an adjustment or save your settings as a preset.
-- Process compatible Seestar FITS exposures, mosaics, and lunar and planetary videos. Open and save linear FITS and supported linear TIFF stacks.
+- In **3.0**, Auto Finish tries up to five treatments on selected full-resolution areas of eligible images. It checks faint detail, star contrast and clipping, and can compare groups from different nights or sensor positions.
+- Open a lunar or planetary AVI, MP4 or supported 8-bit or 16-bit SER video. Skyframe uses measured sharpness to pick the frames to stack.
+- Read **Capture notes** to see what happened and what might help next time. Use **Split view** to compare your finish to a basic stretch at the same zoom.
+- Fine-tune color and curves, undo an adjustment or save a local project to reopen later. You can also open and save linear FITS and supported linear TIFF stacks.
+- Turn on **Sky labels** for supported images with celestial coordinates. Export a separate labeled PNG or choose **Safe to share** on a linear FITS export to remove original metadata. The pixels themselves can still identify the field.
 - Processing runs on your computer. Optional catalog color can use an online lookup.
 
 Each **Stack and Finish** run builds a fresh stack. See the [changelog](CHANGELOG.md) and [historical release notes](RELEASE_HISTORY.md) for details and limitations.
@@ -21,6 +23,8 @@ Each **Stack and Finish** run builds a fresh stack. See the [changelog](CHANGELO
 ## License and third-party components
 
 Skyframe Studio is free for personal, noncommercial use under the [Personal Use License](LICENSE). Commercial and organizational use and redistribution require separate permission. This repository contains documentation and downloads. The application source is maintained privately. Third-party components retain their own licenses and notices, which are included with the installer. See the [FFmpeg source information](OPENCV_FFMPEG_SOURCE.md).
+
+Sky labels use selected object coordinates from the [SIMBAD database](https://simbad.cds.unistra.fr/simbad/), operated at CDS, Strasbourg, France.
 
 ## Feedback
 
