@@ -2,6 +2,24 @@
 
 Get the current Windows installer from [GitHub Releases](https://github.com/fyrestudios/Skyframe-Studio-Downloads/releases). For the full historical release descriptions, see [archived release notes](RELEASE_HISTORY.md).
 
+## 3.1.0
+
+Choose a FITS folder and click **Stack and Finish** as usual. Every run reads the original exposures. No saved stack is automatically reused.
+
+- **Early preview** can show three aligned lights during the folder scan. It is provisional and precedes calibration and rejection.
+- **Multi-scale stacking** keeps a deep color integration and builds paired brightness estimates with different weights for star sharpness. Additional fine contrast needs agreement across both exposure groups. The standard stack remains available when support or memory is insufficient.
+- **Deep Sky** blends smoothing and contrast across the frame using repeated bright and dark structure. Full-resolution trials now check star widths, surrounding light and color. **Studio → Compare looks** previews Natural, Deep Sky and Dramatic. Remembering the selected look is optional.
+- **Capture checks** can compare several real reference orientations, identify persistent isolated detector pixels and test for radial sensitivity changes with independent stars. A short matching broadband set of 4–11 lights can supply repeatable relative colors for individual stars in a deeper dual-band stack.
+- **Skyframe Proof** lets you click to inspect local agreement and variation, blink between groups and review sampled aligned lights. Night and sensor comparisons depend on coverage and are available during the original run. **What changed?** shows the recorded processing stages, including amplified changes from denoising where available.
+- **Multiple targets** with distinct FITS object names can be processed as a temporary gallery. Save the photos before closing it. **Studio → Watch FITS folder** shows a provisional live view and starts a fresh final scan after three quiet minutes. It requires incoming files on disk.
+- **Moon and planets** can keep different frames for different regions and correct supported color offsets. SER accepts 8-bit samples and standard right-aligned 9–16 bit samples in 16-bit words. Packed formats and unknown raw layouts are unsupported.
+- **Studio** can use a local, plate-solved survey FITS file to exclude corroborated regions from the sky fit. Only sky-sampling exclusions are transferred. Survey pixels never enter the photograph. Capture notes now include a rough exposure-time estimate under comparable conditions.
+- **Export image** offers presets for social media, wallpapers and printing, plus a JPEG simulation. **Studio → Save stacking replay** exports an optional MP4 using measured previews in landscape, portrait or square format.
+
+### Limits
+
+Regional processing depends on evidence in the exposures. Full-resolution candidate selection still uses selected crops. Reference checks require suitable coordinates. Star-color estimates are relative, and the sensor model does not replace matched calibration frames. Live monitoring reads a folder without controlling the telescope. Replays use inspection-resolution stage images. Resizing for display adds no new captured detail. The application remains free for personal, noncommercial use.
+
 ## 3.0.0
 
 - **Stack and Finish** still starts fresh. For supported Dark sky stacks, Auto Finish compares up to five edits on selected full-resolution areas. It checks fine variation, star contrast, faint detail and clipping. It keeps the original finish when the measurements are inconclusive.

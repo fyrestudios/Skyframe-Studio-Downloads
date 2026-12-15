@@ -8,11 +8,14 @@ Skyframe Studio is a Windows app for stacking telescope exposures and finishing 
 
 On the release page, choose **Windows-x64-Setup.exe** under Assets. Run Setup to install the app and create desktop and Start menu shortcuts. Everything you need is included. You can skip the ZIP and source archives. The installer is unsigned, so Windows may display a SmartScreen warning.
 
-## What it does
+## What's new in 3.1
 
 - Watch stars align, exposures combine and transient pixels get rejected. **Review frames** lets you inspect a frame by clicking its point on a quality graph.
-- In **3.0**, Auto Finish tries up to five treatments on selected full-resolution areas of eligible images. It checks faint detail, star contrast and clipping, and can compare groups from different nights or sensor positions.
-- Open a lunar or planetary AVI, MP4 or supported 8-bit or 16-bit SER video. Skyframe uses measured sharpness to pick the frames to stack.
+- Skyframe uses paired measurements to decide where sharper exposures can improve detail. **Deep Sky** protects repeatable bright edges and dark dust lanes as it smooths the background.
+- Click a region in **Skyframe Proof** to inspect agreement between groups of exposures. Open **What changed?** to see the measured processing stages.
+- Open lunar and planetary AVI, MP4 or supported SER recordings. Skyframe can choose different frames for different parts of the surface.
+- Give **Stack and Finish** a folder with multiple clearly named targets for a temporary gallery. Save all photos before closing it.
+- In **Studio**, compare three looks, monitor incoming FITS files, protect matching structures with a local survey FITS, or make a short MP4 replay. See the [3.1 release notes](CHANGELOG.md#310) for requirements and limits.
 - Read **Capture notes** to see what happened and what might help next time. Use **Split view** to compare your finish to a basic stretch at the same zoom.
 - Fine-tune color and curves, undo an adjustment or save a local project to reopen later. You can also open and save linear FITS and supported linear TIFF stacks.
 - Turn on **Sky labels** for supported images with celestial coordinates. Export a separate labeled PNG or choose **Safe to share** on a linear FITS export to remove original metadata. The pixels themselves can still identify the field.
