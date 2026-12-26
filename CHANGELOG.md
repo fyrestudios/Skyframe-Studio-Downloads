@@ -2,6 +2,22 @@
 
 Get the current Windows installer from [GitHub Releases](https://github.com/fyrestudios/Skyframe-Studio-Downloads/releases). For the full historical release descriptions, see [archived release notes](RELEASE_HISTORY.md).
 
+## 3.2.0
+
+Pick a FITS folder and click **Stack and Finish**. Skyframe starts from your original files every time. No additional plugins or saved stack cache are needed.
+
+- **Export 3D motion** in the Studio menu turns the finished edit into a silent 5, 8 or 12 second MP4 loop. Preview an orbit or a side-to-side move. Offline depth is simulated. With a reliable sky solution, optionally send the field center and search radius to VizieR to match Gaia DR3 parallaxes. In Gaia mode, only matched stars move relative to the background. Camera travel is exaggerated. This is a visualization, and the original still stays unchanged.
+
+- **Seestar mosaics** can now follow a moving scan. Skyframe locates exposures with matching stars, groups overlapping views and weights their contribution by local coverage. An on-screen map shows where the frames landed. Unverified or missing areas stay unfilled.
+- **Auto Finish** checks faint bright filaments and dark dust lanes in two groups of exposures. When the sky correction hides repeating detail, Skyframe tries gentler settings and checks the sky, grain, bright stars and clipping before accepting a change.
+- **This run** shows clickable previews while stacking. Inspect a step without interrupting processing, or open **What changed?** to play or scrub through sampled stages. These small previews live in memory.
+- **Moon and planet video** shows decoded input early, then the incoming frame alongside the running stack. The quality chart follows the selected frames, including local selections. A new C++ operation combines aligned color samples and weights.
+- **Sensor correction** checks for isolated bright and dark rows or columns on compatible Bayer data. It requires movement across the line and confirmation in separate sets of exposures. Each frame is checked again before correction.
+
+### Limits
+
+Mosaic stitching depends on shared stars, frame coverage and available memory. A scan may produce a single field or a partial mosaic. Check Capture notes and Stack maps before exporting. Exposure time across panels is the sum of accepted exposures. Individual regions may have less time. The new faint-detail check requires a usable split stack and can leave the original finish unchanged. Some glow, uneven backgrounds and star fringes may remain.
+
 ## 3.1.0
 
 Choose a FITS folder and click **Stack and Finish** as usual. Every run reads the original exposures. No saved stack is automatically reused.
@@ -178,4 +194,3 @@ Regional processing depends on evidence in the exposures. Full-resolution candid
 - **2.2.2** introduced inspection and crop export at native pixel scale.
 - **2.2.1** improved automatic galaxy-core protection and used the split exposures to guide fine-grain reduction.
 - **2.2.0** added automated transparency normalization and supported sky-background matching across exposures.
-
