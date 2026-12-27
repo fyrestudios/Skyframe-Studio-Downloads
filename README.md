@@ -8,7 +8,13 @@ Skyframe Studio is a Windows app for stacking telescope exposures and finishing 
 
 On the release page, choose the file ending in **Windows-x64-Setup.exe** under Assets. Run Setup to install the app and create desktop and Start menu shortcuts. Everything you need is included. You can skip the ZIP and source archives. The installer is unsigned, so Windows may display a SmartScreen warning.
 
-## What's new in 3.2
+## What's new in 3.2.1
+
+In **Studio → Export 3D motion**, **Gentle zoom** starts on the full photograph and moves in and out over 12 seconds with a little sideways drift. Choose **Zoom only** to keep the camera centered. Use **Reduce noise** to compare the sky and faint details before saving. Skyframe now tries Windows H.264 first for cleaner video.
+
+[Read the 3.2.1 release notes](CHANGELOG.md#321)
+
+## Also in 3.2
 
 - **[Export 3D motion](CHANGELOG.md#320)** in Studio creates a looping MP4 from your finished photo. Use simulated depth offline or opt into Gaia parallax matching for supported star fields.
 

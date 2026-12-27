@@ -2,6 +2,16 @@
 
 Get the current Windows installer from [GitHub Releases](https://github.com/fyrestudios/Skyframe-Studio-Downloads/releases). For the full historical release descriptions, see [archived release notes](RELEASE_HISTORY.md).
 
+## 3.2.1
+
+- **Gentle zoom** is the new default in **Studio → Export 3D motion**. It starts on your full photo, eases closer with a small sideways drift and returns over 12 seconds. The camera stays level with no vertical bobbing.
+- **Zoom only** keeps the view centered and the stars fixed to the photo. Orbit and Side to side are still available.
+- The preview now targets 30 frames per second and limits sudden jumps after a delay. You can still adjust motion strength and choose a 5, 8 or 12 second loop.
+- **Reduce noise** reduces faint yellow-green sky glow, grain and isolated color specks once before the camera moves. It starts on for deep-sky photos. If you want to keep more faint light, toggle it off in the preview.
+- Skyframe now tries the Windows H.264 encoder directly to reduce compression artifacts around stars. If that encoder is unavailable, Skyframe tries the existing MP4 options.
+
+The change applies to new video exports. Your still photo, stack and existing videos stay unchanged.
+
 ## 3.2.0
 
 Pick a FITS folder and click **Stack and Finish**. Skyframe starts from your original files every time. No additional plugins or saved stack cache are needed.
