@@ -10,7 +10,7 @@ On the release page, choose the file ending in **Windows-x64-Setup.exe** under A
 
 ## What's new in 3.2.1
 
-In **Studio → Export 3D motion**, **Gentle zoom** starts on the full photograph and moves in and out over 12 seconds with a little sideways drift. Choose **Zoom only** to keep the camera centered. Use **Reduce noise** to compare the sky and faint details before saving. Skyframe now tries Windows H.264 first for cleaner video.
+In **Studio → Export 3D motion**, **Gentle zoom** starts on the full photograph and moves in and out over 12 seconds with a little sideways drift. Choose **Zoom only** to keep the camera centered. Use **Reduce noise** and **Black sky** to compare the sky and faint details before saving. Skyframe now tries Windows H.264 first for cleaner video.
 
 [Read the 3.2.1 release notes](CHANGELOG.md#321)
 

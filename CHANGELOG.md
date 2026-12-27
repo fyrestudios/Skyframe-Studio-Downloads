@@ -8,6 +8,7 @@ Get the current Windows installer from [GitHub Releases](https://github.com/fyre
 - **Zoom only** keeps the view centered and the stars fixed to the photo. Orbit and Side to side are still available.
 - The preview now targets 30 frames per second and limits sudden jumps after a delay. You can still adjust motion strength and choose a 5, 8 or 12 second loop.
 - **Reduce noise** reduces faint yellow-green sky glow, grain and isolated color specks once before the camera moves. It starts on for deep-sky photos. If you want to keep more faint light, toggle it off in the preview.
+- **Black sky** gives the video a darker background and switches on automatically when Skyframe detects a widespread dim yellow-green cast. Turn it off to keep more faint light around your subject.
 - Skyframe now tries the Windows H.264 encoder directly to reduce compression artifacts around stars. If that encoder is unavailable, Skyframe tries the existing MP4 options.
 
 The change applies to new video exports. Your still photo, stack and existing videos stay unchanged.
